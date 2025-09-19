@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "price": 899,
+    "cat": "electronics",
+    "img": "https://source.unsplash.com/400x300/?laptop"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone X",
+    "price": 499,
+    "cat": "electronics",
+    "img": "https://source.unsplash.com/400x300/?smartphone"
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 79,
+    "cat": "sports",
+    "img": "https://source.unsplash.com/400x300/?shoes"
+  },
+  {
+    "id": 4,
+    "name": "Wrist Watch",
+    "price": 129,
+    "cat": "fashion",
+    "img": "https://source.unsplash.com/400x300/?watch"
+  },
+  {
+    "id": 5,
+    "name": "Camera Pro",
+    "price": 299,
+    "cat": "electronics",
+    "img": "https://source.unsplash.com/400x300/?camera"
+  },
+  {
+    "id": 6,
+    "name": "Sofa Set",
+    "price": 599,
+    "cat": "home",
+    "img": "https://source.unsplash.com/400x300/?sofa"
+  }
+]
